@@ -51,7 +51,7 @@ import java.util.regex.Pattern;
 
 @Service
 @Slf4j
-public class LlmProviderConfigService {
+public class   LlmProviderConfigService {
 
   private final LlmProviderProperties properties;
   private final LlmProviderRegistry registry;
